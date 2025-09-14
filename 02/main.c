@@ -1,14 +1,9 @@
-//
-//  main.c
-//  02
-//
-//  Created by MD JW Lee on 9/12/25.
-//
-
 #include <stdio.h>
-
-int main(int argc, const char * argv[]) {
-    // insert code here...
-    printf("Hello, World!\n");
+#include <stdlib.h>
+int main(int argc, char *argv[])
+{
+    printf("Hello Sookmyeong Electronics!\n");
+    system("PAUSE");
     return 0;
 }
+ 
